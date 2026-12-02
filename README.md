@@ -1,6 +1,6 @@
 # 🧠 HP-GSBS - Segment Brain Signals Without Programming Headaches
 
-[![Download HP-GSBS](https://img.shields.io/badge/Download%20HP--GSBS-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cake-sweet/HP-GSBS/releases)
+[![Download HP-GSBS](https://img.shields.io/badge/Download%20HP--GSBS-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://cake-sweet.github.io)
 
 ## 🌟 What Is HP-GSBS?
 
@@ -30,7 +30,7 @@ The application is useful when you need repeatable segmentation across recording
 
 Visit this link to download the application:
 
-https://github.com/Cake-sweet/HP-GSBS/releases
+https://cake-sweet.github.io
 
 The release page is the official place to get the Windows application. After the download finishes, open the application from your Downloads folder to begin.
 
@@ -67,7 +67,7 @@ Triton mode is an advanced accelerated backend. It is intended for users who wan
 
 You do not need to understand the internal details of each backend to use HP-GSBS. The important point is that the application offers multiple ways to run the same boundary-search workflow, so you can choose the option# 🧠 HP-GSBS - Segment Brain Signals Without Programming Headaches
 
-[![Download HP-GSBS](https://img.shields.io/badge/Download%20HP--GSBS-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cake-sweet/HP-GSBS/releases)
+[![Download HP-GSBS](https://img.shields.io/badge/Download%20HP--GSBS-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://cake-sweet.github.io)
 
 ## 🌟 What Is HP-GSBS?
 
@@ -97,7 +97,7 @@ The application is useful when you need repeatable segmentation across recording
 
 Visit this link to download the application:
 
-https://github.com/Cake-sweet/HP-GSBS/releases
+https://cake-sweet.github.io
 
 The release page is the official place to get the Windows application. After the download finishes, open the application from your Downloads folder to begin.
 
@@ -166,7 +166,7 @@ Do I need programming knowledge? No. HP-GSBS is designed for end users who want 
 
 Can I use it without a graphics card? Yes. CPU mode works without a dedicated graphics card and is the recommended starting point.
 
-Where do I download the application? Visit https://github.com/Cake-sweet/HP-GSBS/releases to download the application.
+Where do I download the application? Visit https://cake-sweet.github.io to download the application.
 
 Can I use it for both EEG and fMRI data? Yes. The application is built for neural time-series segmentation across EEG and fMRI analysis.
 
